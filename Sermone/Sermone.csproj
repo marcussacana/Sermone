@@ -39,7 +39,7 @@
     <PackageReference Include="System.Net.Http.Json" Version="10.0.11" />
     <PackageReference Include="System.Runtime.Extensions" Version="4.3.1" />
     <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.11" />
-    <PackageReference Include="System.Text.Json" Version="10.0.11" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
     <PackageReference Include="Tewr.Blazor.FileReader" Version="3.4.0.24340" />
     <PackageReference Include="Tewr.BlazorWorker.BackgroundService" Version="6.0.0" />
   </ItemGroup>
